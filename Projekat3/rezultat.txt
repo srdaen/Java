@@ -1,0 +1,16 @@
+STATUS: Player[Zac] @ (12,9) HP=0
+
+NEPRIJATELJI U KOLIZIJI (3):
+ - Kayle (MeleeEnemy)
+ - Urgot (BossEnemy)
+ - Talon (MeleeEnemy)
+
+LOG:
+ - ADD: Kayle
+ - ADD: Katarina
+ - ADD: Urgot
+ - ADD: Talon
+ - ADD: Elder Dragon
+ - HIT: Kayle uradio 20 DMG -> HP 90 -> 70
+ - HIT: Urgot uradio 70 DMG -> HP 70 -> 0
+ - HIT: Talon uradio 15 DMG -> HP 0 -> 0
